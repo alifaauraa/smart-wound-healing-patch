@@ -28,8 +28,30 @@ Daftar pustaka ini memuat referensi ilmiah yang digunakan sebagai dasar pengemba
 
 12. Yang, D., Chen, H., Wei, H., Liu, A., Wei, D. X., & Chen, J. (2024). Hydrogel wound dressings containing bioactive compounds originated from traditional Chinese herbs: A review. *Smart Materials in Medicine, 5*(1), 153–165. https://doi.org/10.1016/j.smaim.2023.10.004
 
-## Catatan
+13. Cho Aye, K., et al. (2023). Fabrication and evaluation of chlorhexidine gluconate-incorporated chitosan-poly (vinyl alcohol) hydrogel films for infected wounds. *Thai Bulletin of Pharmaceutical Sciences*, *18*(2), 39–48.
 
-Referensi di atas dihimpun dari dokumen proposal dan spesifikasi produk BM100 dan BM200. Daftar ini perlu diperbarui apabila terdapat referensi tambahan pada dokumen pengembangan desain BM300 atau sumber lain yang benar-benar digunakan dalam proyek.
+14. Handayani, L., Aprilia, S., Arahman, N., & Bilad, M. R. (2024). Anthocyanin extraction and pH-modulated color alterations in butterfly pea flower (*Clitoria ternatea* L.). *IOP Conference Series: Earth and Environmental Science*, *1359*(1), 012087. https://doi.org/10.1088/1755-1315/1359/1/012087
 
-Referensi yang membahas material atau sistem berbeda dari formulasi prototipe tetap perlu dibaca secara kritis. Temuan dari penelitian terdahulu tidak dapat langsung dianggap sebagai bukti bahwa prototipe *Smart Wound Healing Patch* memiliki efektivitas atau keamanan yang sama.
+15. Khan, M. U. A., et al. (2021). Development of antibacterial, degradable and pH-responsive chitosan/guar gum/polyvinyl alcohol blended hydrogels for wound dressing. *Molecules*, *26*(19), 5937. https://doi.org/10.3390/molecules26195937
+
+16. Kiti, K., Thanomsilp, C., & Suwantong, O. (2022). The potential use of colorimetric pH sensor from *Clitoria ternatea* flower for indicating bacterial infection in wound dressing application. *Microchemical Journal*, *177*, 107277. https://doi.org/10.1016/j.microc.2022.107277
+
+17. Liu, J., Jiang, W., Xu, Q., & Zheng, Y. (2022). Progress in antibacterial hydrogel dressing. *Gels*, *8*(8), 503. https://doi.org/10.3390/gels8080503
+
+18. Massarelli, E., et al. (2021). Polyvinyl alcohol/chitosan wound dressings loaded with antiseptics. *International Journal of Pharmaceutics*, *593*, 120110. https://doi.org/10.1016/j.ijpharm.2020.120110
+
+19. Qing, X., et al. (2021). Preparation and properties of polyvinyl alcohol/N-succinyl chitosan/lincomycin composite antibacterial hydrogels for wound dressing. *Carbohydrate Polymers*, *261*, 117875. https://doi.org/10.1016/j.carbpol.2021.117875
+
+20. Su, J., Li, J., Liang, J., Zhang, K., & Li, J. (2021). Hydrogel preparation methods and biomaterials for wound dressing. *Life*, *11*(10), 1016. https://doi.org/10.3390/life11101016
+
+21. Sumiasih, I. H. (2022). Indicator film of natural coloring of butterfly pea (*Clitoria ternatea* L.) as detection of beef damage. *International Journal of Applied Biology*, *6*(1), 79–92. https://doi.org/10.20956/ijab.v6i1.19241
+
+22. Xiong, S., et al. (2022). Vanillin enhances the antibacterial and antioxidant properties of polyvinyl alcohol-chitosan hydrogel dressings. *International Journal of Biological Macromolecules*, *220*, 109–116. https://doi.org/10.1016/j.ijbiomac.2022.08.052
+
+23. Yi, Y., et al. (2022). Preparation and properties of N-glycosylated chitosan/polyvinyl alcohol hydrogels for use in wound dressings. *Journal of Applied Biomaterials & Functional Materials*, *20*. https://doi.org/10.1177/22808000221101809
+
+24. Zhao, J., et al. (2023). Chitosan-based hydrogel wound dressing: From mechanism to applications, a review. *International Journal of Biological Macromolecules*, *244*, 125250. https://doi.org/10.1016/j.ijbiomac.2023.125250
+
+
+
+
