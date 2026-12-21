@@ -13,11 +13,10 @@ Prototipe dibuat menggunakan bahan dasar PVA dan kitosan dengan pelarut berupa a
 Pengujian yang direncanakan untuk mengevaluasi karakteristik prototipe meliputi:
 
 1. **Uji *swelling*** untuk mengetahui kemampuan hidrogel menyerap dan menahan cairan.
-2. **Uji kelembapan** untuk mengevaluasi karakteristik kelembapan prototipe sesuai metode pengujian yang digunakan.
-3. **Uji pH permukaan** untuk mengetahui nilai pH pada permukaan hidrogel.
-4. **Uji antibakteri** untuk mengevaluasi aktivitas antibakteri prototipe melalui pengujian laboratorium yang sesuai.
+2. **Uji pH permukaan** untuk mengetahui nilai pH pada permukaan hidrogel.
+3. **Uji antibakteri** untuk mengevaluasi aktivitas antibakteri prototipe melalui pengujian laboratorium yang sesuai.
 
-Hasil setiap pengujian akan dicatat dan dianalisis berdasarkan data pengamatan yang diperoleh. Pengujian respons perubahan warna terhadap pH, apabila dilakukan, juga dapat didokumentasikan sebagai pengujian tambahan untuk mengevaluasi fungsi indikator bunga telang.
+Hasil setiap pengujian akan dicatat dan dianalisis berdasarkan data pengamatan yang diperoleh.
 
 ## 4. Evaluasi dan Pengembangan
 
