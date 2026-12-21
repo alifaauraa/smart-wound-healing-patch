@@ -31,7 +31,6 @@ Prototipe dibuat menggunakan matriks PVA dan kitosan dengan penambahan bahan ber
 | Pengujian | Tujuan |
 |---|---|
 | Uji *swelling* | Mengetahui kemampuan hidrogel menyerap cairan. |
-| Uji kelembapan | Mengevaluasi karakteristik kelembapan sesuai metode pengujian. |
 | Uji pH permukaan | Mengetahui nilai pH permukaan hidrogel. |
 | Uji antibakteri | Mengevaluasi aktivitas antibakteri melalui pengujian laboratorium. |
 
