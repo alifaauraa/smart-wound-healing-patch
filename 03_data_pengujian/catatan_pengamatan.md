@@ -15,7 +15,7 @@
 | Parameter | Hasil |
 |---|---|
 | Metode pengukuran | Kontak langsung pada permukaan patch yang dibasahi sedikit akuades |
-| Alat ukur | pHmeteter |
+| Alat ukur | pHmeter |
 | Nilai pH permukaan | 6,8 |
 | Jumlah pengulangan | 3 Kali |
 
